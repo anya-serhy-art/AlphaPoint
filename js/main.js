@@ -1,44 +1,61 @@
 const slides = document.querySelectorAll(".slide");
 
-document.querySelector(".next").onclick = function(){
+let current = 0;
+
+function showSlide(){
 
     slides.forEach(function(slide){
 
-        slide.style.opacity = "0";
+        slide.classList.remove("active");
 
     });
 
-    setTimeout(function(){
-
-        slides.forEach(function(slide){
-
-            slide.style.opacity = "1";
-
-        });
-
-    },300);
+    slides[current].classList.add("active");
 
 }
 
-document.querySelector(".prev").onclick = function(){
+if(window.innerWidth <= 768){
 
-    slides.forEach(function(slide){
-
-        slide.style.opacity = "0";
-
-    });
-
-    setTimeout(function(){
-
-        slides.forEach(function(slide){
-
-            slide.style.opacity = "1";
-
-        });
-
-    },300);
+    showSlide();
 
 }
+
+document.querySelector(".next").onclick=function(){
+
+    if(window.innerWidth<=768){
+
+        current++;
+
+        if(current>=slides.length){
+
+            current=0;
+
+        }
+
+        showSlide();
+
+    }
+
+}
+
+document.querySelector(".prev").onclick=function(){
+
+    if(window.innerWidth<=768){
+
+        current--;
+
+        if(current<0){
+
+            current=slides.length-1;
+
+        }
+
+        showSlide();
+
+    }
+
+}
+
 const questions = document.querySelectorAll(".faq-question");
 
 questions.forEach(function(question){
@@ -72,65 +89,12 @@ themeBtn.onclick = function(){
     document.body.classList.toggle("dark");
 
 }
-const lang = {
+const burger = document.querySelector(".burger");
 
-    ua:{
+const nav = document.querySelector("nav");
 
-        title:"Ласкаво просимо до Alpha Point",
+burger.onclick = function(){
 
-        subtitle:"Місце, де ти знайдеш все, що тобі потрібно.",
-
-        button:"Записатися"
-
-    },
-
-    pl:{
-
-        title:"Witamy w Alpha Point",
-
-        subtitle:"Miejsce, w którym znajdziesz wszystko, czego potrzebujesz.",
-
-        button:"Zapisz się"
-
-    },
-
-    en:{
-
-        title:"Welcome to Alpha Point",
-
-        subtitle:"The place where you will find everything you need.",
-
-        button:"Sign Up"
-
-    }
-
-};
-function changeLanguage(language){
-
-    document.getElementById("title").textContent =
-    lang[language].title;
-
-    document.getElementById("subtitle").textContent =
-    lang[language].subtitle;
-
-    document.getElementById("signup-btn").textContent =
-    lang[language].button;
-
-}
-document.getElementById("ua").onclick=function(){
-
-    changeLanguage("ua");
-
-}
-
-document.getElementById("pl").onclick=function(){
-
-    changeLanguage("pl");
-
-}
-
-document.getElementById("en").onclick=function(){
-
-    changeLanguage("en");
+    nav.classList.toggle("active");
 
 }

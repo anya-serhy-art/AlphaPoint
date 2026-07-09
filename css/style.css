@@ -44,6 +44,19 @@ header{
     font-weight:bold;
     color:WHITE;
 }
+.burger{
+
+    display:none;
+
+    margin-left:auto;
+
+    font-size:35px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
 
 /* Меню */
 
@@ -816,100 +829,8 @@ footer{
     transform:translateY(-3px);
 
 }
-@media (max-width: 768px) {
 
-    .top-menu {
-        flex-direction: column;
-        gap: 20px;
-    }
 
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
-
-}
-@media (max-width: 768px) {
-
-    header {
-        padding: 20px;
-        height: auto;
-    }
-
-    .hero {
-        height: auto;
-        padding: 60px 0;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .hero p {
-        font-size: 18px;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .slider {
-        flex-direction: column;
-    }
-
-    .cards {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .slide {
-        width: 90%;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .teacher-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .teacher-card {
-        width: 100%;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .advantages-container {
-        grid-template-columns: 1fr;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .faq-question {
-        font-size: 18px;
-        padding: 20px;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .contact-container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-}
-@media (max-width: 768px) {
-
-    .footer-container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-}
 #theme-btn{
 
     background:none;
@@ -966,4 +887,320 @@ body.dark .contact{
 
 body.dark footer{
     background:#111;
+}
+
+
+@media (max-width:768px){
+
+    header{
+        padding:20px;
+        height:auto;
+    }
+
+  
+
+    .logo{
+        font-size:28px;
+    }
+    .burger{
+
+
+    margin-left:auto;
+        display:block;
+
+    }
+
+    nav{
+
+        display:none;
+
+        width:100%;
+
+    }
+
+    nav.active{
+
+        display:block;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:20px;
+
+        padding:20px 0;
+
+    }
+
+    .top-menu{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-direction:row;
+
+}
+    nav ul{
+        gap:20px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        font-size:17px;
+    }
+
+    .hero{
+        height:auto;
+        padding:80px 0;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:20px;
+        width:90%;
+        margin:auto;
+        margin-bottom:35px;
+    }
+
+    .btn{
+        padding:15px 30px;
+    }
+
+    .offers{
+        padding:70px 20px;
+    }
+
+    .offers h2{
+        font-size:42px;
+    }
+
+    .slider{
+        gap:15px;
+    }
+
+    .cards{
+        gap:15px;
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .slide{
+        width:280px;
+        margin-top:20px;
+    }
+
+    .prev,
+    .next{
+        width:55px;
+        height:55px;
+        font-size:26px;
+    }
+
+    .teachers{
+        padding:70px 20px;
+    }
+
+    .teachers h2{
+        font-size:42px;
+    }
+
+    .subtitle{
+        font-size:18px;
+    }
+
+    .teacher-card{
+        width:100%;
+        max-width:500px;
+        flex-direction:column;
+    }
+
+    .teacher-image{
+        width:100%;
+        padding:30px;
+    }
+
+    .teacher-image img{
+        width:180px;
+    }
+
+    .teacher-info{
+        width:100%;
+    }
+
+    .advantages{
+        padding:70px 20px;
+    }
+
+    .advantages h2{
+        font-size:42px;
+    }
+
+    .advantages-container{
+        grid-template-columns:1fr;
+    }
+
+    .cta{
+        height:auto;
+        padding:60px 20px;
+    }
+
+    .overlay{
+        flex-direction:column;
+        text-align:center;
+        gap:25px;
+    }
+
+    .faq{
+        padding:70px 20px;
+    }
+
+    .faq h2{
+        font-size:42px;
+    }
+
+    .contact{
+        padding:70px 20px;
+    }
+
+    .contact-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .contact-social{
+        align-items:center;
+    }
+    .cards{
+
+    justify-content:center;
+
+}
+
+.slide{
+
+    display:none;
+
+}
+
+.slide.active{
+
+    display:block;
+
+}
+
+}
+
+
+
+@media (max-width:480px){
+
+    .logo{
+        font-size:24px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .btn{
+        width:220px;
+        text-align:center;
+    }
+
+    .offers h2,
+    .teachers h2,
+    .advantages h2,
+    .faq h2,
+    .contact h2{
+        font-size:34px;
+    }
+
+    .subtitle,
+    .advantages-subtitle{
+        font-size:16px;
+    }
+
+    .slide{
+        width:100%;
+        max-width:280px;
+    }
+
+    .prev,
+    .next{
+        width:45px;
+        height:45px;
+        font-size:22px;
+    }
+
+    .teacher-info{
+        padding:25px;
+    }
+
+    .teacher-info h3{
+        font-size:30px;
+    }
+
+    .teacher-info li{
+        font-size:17px;
+    }
+
+    .advantage-card{
+        padding:25px;
+    }
+
+    .advantage-card h3{
+        font-size:24px;
+    }
+
+    .advantage-card p{
+        font-size:16px;
+    }
+
+    .faq-question{
+        font-size:18px;
+        padding:20px;
+    }
+
+    .faq-answer{
+        font-size:16px;
+    }
+
+    .contact-info h3{
+        font-size:28px;
+    }
+
+    .contact-info p,
+    .contact-info a{
+        font-size:18px;
+    }
+
+    .contact-social a{
+        width:100%;
+        max-width:250px;
+    }
+
+    .signup form{
+        width:100%;
+    }
+
 }
