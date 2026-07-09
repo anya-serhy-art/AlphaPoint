@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Запис на пробний урок</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="signup-header">
+
+    <a href="index.html" class="back-btn">
+        ← На головну
+    </a>
+
+    <h1>Запис на пробний урок</h1>
+
+    <p>
+        Заповніть форму нижче, і ми зв'яжемося з вами найближчим часом.
+    </p>
+
+</div>
+
+<section class="signup">
+
+    <form action="https://formspree.io/f/xqevvnyb" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Ваше ім'я"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Ваш Email"
+            required
+        >
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Номер телефону"
+            required
+        >
+
+        <select name="subject">
+
+            <option selected disabled>
+                Оберіть предмет
+            </option>
+
+            <option>Математика</option>
+
+            <option>Вища математика</option>
+
+            <option>Дискретна математика</option>
+
+            <option>Математичний аналіз</option>
+
+            <option>Алгебра з теорією чисел</option>
+
+            <option>Польська мова</option>
+
+            <option>Egzamin Ósmoklasisty</option>
+
+            <option>НМТ</option>
+
+            <option>Реферати</option>
+
+            <option>Презентації</option>
+
+            <option>Есе</option>
+
+            <option>Резюме</option>
+
+        </select>
+
+        <textarea
+
+            name="message"
+
+            rows="6"
+
+            placeholder="Ваше повідомлення"
+
+        ></textarea>
+
+        <button type="submit">
+
+            Записатися
+
+        </button>
+
+    </form>
+
+</section>
+
+</body>
+
+</html>
